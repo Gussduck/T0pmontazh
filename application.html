@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Форма заявки — ТОО "ТопМонтаж"</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container" style="padding: 40px;">
+        <h2>Отправить проект на оценку</h2>
+        <p>Заполните форму — мы свяжемся в рабочее время.</p>
+
+        <div style="max-width:600px; margin-top:20px;">
+            <form id="application-form">
+                <div class="form-group">
+                    <input type="text" name="name" placeholder="Ваше имя / Компания" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" name="phone" placeholder="Телефон или WhatsApp" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" name="email" placeholder="Email (необязательно)">
+                </div>
+                <div class="form-group">
+                    <label style="display:block; margin-bottom:8px;">Прикрепить проект (PDF)</label>
+                    <input type="file" name="project_file" accept=".pdf,.zip,.rar">
+                </div>
+                <div class="form-group">
+                    <button class="btn btn-yellow" type="submit">Отправить заявку</button>
+                </div>
+            </form>
+            <p style="margin-top:10px;"><a href="index.html">Вернуться на главную</a></p>
+        </div>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>

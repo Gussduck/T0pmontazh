@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ТОО "ТопМонтаж" | Строительство наружных инженерных сетей</title>
+    <!-- Подключаем строгий шрифт -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ШАПКА -->
+    <header>
+        <div class="container header-content">
+            <div class="logo-wrapper">
+                <div class="logo">
+                    <img src="logo.png" alt="ТОО ТопМонтаж логотип">
+                </div>
+            </div>
+            
+
+            <!-- Навигация / Контакты -->
+            <nav class="nav-menu" id="nav-menu">
+                <div class="header-contacts">
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ГЛАВНЫЙ ЭКРАН -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-text">
+                <span class="hero-label">Для генподрядчиков и застройщиков</span>
+                <h1>Полный цикл устройства наружных сетей НВК и ТС для ЖК</h1>
+                <p>Берем на себя все этапы: от поставки материалов и СМР до пуско-наладки и сдачи сетей на баланс городским службам. Строго соблюдаем графики.</p>
+            </div>
+                <div class="hero-form">
+                    <h3>Отправьте проект на оценку</h3>
+                    <a href="https://wa.me/77011854000?text=Здравствуйте!%20Хочу%20обсудить%20проект%20по%20наружным%20сетям." target="_blank" class="btn btn-yellow">Написать нам</a>
+                    <p style="font-size: 12px; margin-top: 10px; color: #666; text-align: center;">Прикрепить проект можно будет в чате</p>
+                </div>
+        </div>
+    </section>
+
+    <!-- КЛИЕНТЫ -->
+    <section class="clients">
+        <div class="container">
+            <h3>Нам доверяют лидеры рынка:</h3>
+
+            <div class="tabs clients-tabs">
+                <button class="tab-btn active" onclick="openTab('bi', this)">BI Group</button>
+                <button class="tab-btn" onclick="openTab('sardar', this)">Sardar Group</button>
+                <button class="tab-btn" onclick="openTab('sensata', this)">Sensata</button>
+                <button class="tab-btn" onclick="openTab('galamat', this)">Galamat</button>
+            </div>
+
+            <!-- Контент портфолио для компаний (перенесено из раздела "ПОРТФОЛИО") -->
+            <div id="bi" class="tab-content active" style="display:block;">
+                <div class="portfolio-list">
+                    <div class="portfolio-item">МЖК «Аксу 4 - 10» <span>НВК и Тепловые сети</span></div>
+                    <div class="portfolio-item">МЖК «Sfera Park» (Проезды 5,8,12) <span>Магистральные сети НВК</span></div>
+                    <div class="portfolio-item">МЖК «Capital Park» (Emotions, Joy, Melody, Vector) <span>НВК и Тепловые сети</span></div>
+                    <div class="portfolio-item">МЖК «Aru Park 1-3» <span>НВК и Тепловые сети</span></div>
+                    <div class="portfolio-item">МЖК «Space» / «Space Plus» <span>НВК и Тепловые сети</span></div>
+                    <div class="portfolio-item">МЖК «Uia Daryn 1-3, N» <span>Наружные сети водопровода и канализации</span></div>
+                    <div class="portfolio-item">МЖК «Белорусский квартал», «Jetisu Bereke», Завод Modex <span>НВК</span></div>
+                </div>
+            </div>
+
+            <div id="sardar" class="tab-content" style="display:none;">
+                <div class="portfolio-list">
+                    <div class="portfolio-item">МЖК «Sardar Uly Dala» <span>НВК и Тепловые сети</span></div>
+                    <div class="portfolio-item">МЖК «Sardar Riverside» (1, 2 очередь) <span>НВК и Тепловые сети</span></div>
+                </div>
+            </div>
+
+            <div id="sensata" class="tab-content" style="display:none;">
+                <div class="portfolio-list">
+                    <div class="portfolio-item">МЖК «Manar-3» <span>Наружные сети водопровода и канализации</span></div>
+                </div>
+            </div>
+
+            <div id="galamat" class="tab-content" style="display:none;">
+                <div class="portfolio-list">
+                    <div class="portfolio-item">ЖК «Кургальжинка» <span>Наружные сети водопровода и канализации</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- УСЛУГИ -->
+    <section class="services">
+        <div class="container">
+            <h2>Специализация компании</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Наружные сети водопровода и канализации (НВК)</h3>
+                    <p>Прокладка магистральных и внутриквартальных сетей водоснабжения, бытовой и ливневой канализации любой сложности.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Тепловые сети (ТС)</h3>
+                    <p>Монтаж трубопроводов теплоснабжения, устройство тепловых камер, изоляционные работы.</p>
+                </div>
+            </div>
+            <div class="advantages">
+                <h3>Почему выбирают нас:</h3>
+                <ul>
+                    <li>Полный цикл строительно-монтажных работ</li>
+                    <li>Опыт работы с крупными застройщиками</li>
+                    <li>Поставка всех материалов и оборудования</li>
+                    <li>Сдача сетей на баланс городским службам</li>
+                    <li>Проведение пуско-наладочных испытаний</li>
+                    <li>Подписание декларации о соответствии</li>
+                    <li>Жесткое соблюдение сроков строительства</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- ПОРТФОЛИО (перенесено в секцию клиентов) -->
+
+
+
+    <!-- О КОМПАНИИ И РЕКВИЗИТЫ -->
+    <section class="about">
+        <div class="container about-flex">
+            <div class="about-text">
+                <h2>О Компании </h2>
+                <p>Мы — профильная подрядная организация, специализирующаяся исключительно на наружных инженерных сетях. Наш главный принцип — забирать у генподрядчика головную боль по коммуникациям.</p>
+                <br>
+                <p>Мы сдаем объекты "под ключ", включая самую сложную часть — бюрократию по передаче сетей городским службам Астаны. Вся наша работа подкрепляется подписанием деклараций о соответствии.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ПОДВАЛ (КОНТАКТЫ) -->
+    <footer>
+        <div class="container footer-flex">
+            <div class="footer-info">
+                <h2>Обсудить проект напрямую с директором</h2>
+                <p>Готов ответить на технические вопросы, обсудить объемы и условия сотрудничества.</p>
+                <p>📞 <strong>+7 701 185 4000</strong> (Никита)</p>
+                <p>✉️ Top_montazh@bk.ru</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ПЛАВАЮЩАЯ КНОПКА WHATSAPP -->
+    <a href="https://wa.me/77011854000?text=Здравствуйте!%20Хочу%20обсудить%20проект%20по%20наружным%20сетям." class="wa-float" target="_blank">
+        💬
+    </a>
+
+    <!-- СКРИПТ ДЛЯ ПЕРЕКЛЮЧЕНИЯ ВЗКЛАДОК ПОРТФОЛИО -->
+    <script src="scripts.js"></script>
+</body>
+</html>
